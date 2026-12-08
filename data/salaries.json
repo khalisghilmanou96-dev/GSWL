@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08T01:52:42.705362+00:00",
-  "engine_checked_at": "2026-12-08T01:52:42.705362+00:00",
+  "updated": "2026-12-08T13:06:48.450930+00:00",
+  "engine_checked_at": "2026-12-08T13:06:48.450930+00:00",
   "records": [
     {
       "currency": "USD",
@@ -14,12 +14,12 @@
       "primary_source": "BLS",
       "source_quality": "NATIONAL_OFFICIAL",
       "source_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/CES0500000003",
-      "source_checked_at": "2026-12-08T01:52:42.705362+00:00",
-      "observation_verified_at": "2026-12-08T01:52:42.705362+00:00",
+      "source_checked_at": "2026-12-08T13:06:48.450930+00:00",
+      "observation_verified_at": "2026-12-08T13:06:48.450930+00:00",
       "first_detected_at": "2026-12-04T18:59:00.691062+00:00",
       "last_alert_at": null,
       "change_pct": 0.21,
-      "engine_checked_at": "2026-12-08T01:52:42.705362+00:00",
+      "engine_checked_at": "2026-12-08T13:06:48.450930+00:00",
       "freshness": "FRESH",
       "official_publication_at": null,
       "detection_lag_seconds": null
@@ -41,10 +41,11 @@
       "first_detected_at": "2026-10-04T11:41:11.741671+00:00",
       "last_alert_at": null,
       "change_pct": 3.96,
-      "engine_checked_at": "2026-12-08T01:52:42.705362+00:00",
+      "engine_checked_at": "2026-12-08T13:06:48.450930+00:00",
       "freshness": "FRESH",
       "official_publication_at": null,
-      "detection_lag_seconds": null
+      "detection_lag_seconds": null,
+      "retained_previous_official": true
     },
     {
       "currency": "INR",
@@ -63,10 +64,11 @@
       "first_detected_at": "2026-10-04T11:41:11.741671+00:00",
       "last_alert_at": "2026-10-04T11:41:11.741671+00:00",
       "change_pct": 6.77,
-      "engine_checked_at": "2026-12-08T01:52:42.705362+00:00",
+      "engine_checked_at": "2026-12-08T13:06:48.450930+00:00",
       "freshness": "FRESH",
       "official_publication_at": null,
-      "detection_lag_seconds": null
+      "detection_lag_seconds": null,
+      "retained_previous_official": true
     },
     {
       "currency": "CAD",
@@ -85,10 +87,11 @@
       "first_detected_at": "2026-10-04T11:41:11.741671+00:00",
       "last_alert_at": null,
       "change_pct": 3.06,
-      "engine_checked_at": "2026-12-08T01:52:42.705362+00:00",
+      "engine_checked_at": "2026-12-08T13:06:48.450930+00:00",
       "freshness": "FRESH",
       "official_publication_at": null,
-      "detection_lag_seconds": null
+      "detection_lag_seconds": null,
+      "retained_previous_official": true
     },
     {
       "currency": "BRL",
@@ -107,10 +110,11 @@
       "first_detected_at": "2026-10-04T11:41:11.741671+00:00",
       "last_alert_at": "2026-10-04T11:41:11.741671+00:00",
       "change_pct": 7.55,
-      "engine_checked_at": "2026-12-08T01:52:42.705362+00:00",
+      "engine_checked_at": "2026-12-08T13:06:48.450930+00:00",
       "freshness": "FRESH",
       "official_publication_at": null,
-      "detection_lag_seconds": null
+      "detection_lag_seconds": null,
+      "retained_previous_official": true
     },
     {
       "currency": "RUB",
@@ -129,10 +133,11 @@
       "first_detected_at": "2026-10-04T11:41:11.741671+00:00",
       "last_alert_at": "2026-10-04T11:41:11.741671+00:00",
       "change_pct": 59.77,
-      "engine_checked_at": "2026-12-08T01:52:42.705362+00:00",
+      "engine_checked_at": "2026-12-08T13:06:48.450930+00:00",
       "freshness": "STALE",
       "official_publication_at": null,
-      "detection_lag_seconds": null
+      "detection_lag_seconds": null,
+      "retained_previous_official": true
     },
     {
       "currency": "AUD",
@@ -151,10 +156,11 @@
       "first_detected_at": "2026-10-04T11:41:11.741671+00:00",
       "last_alert_at": null,
       "change_pct": 4.9,
-      "engine_checked_at": "2026-12-08T01:52:42.705362+00:00",
+      "engine_checked_at": "2026-12-08T13:06:48.450930+00:00",
       "freshness": "STALE",
       "official_publication_at": null,
-      "detection_lag_seconds": null
+      "detection_lag_seconds": null,
+      "retained_previous_official": true
     },
     {
       "currency": "MXN",
@@ -173,10 +179,11 @@
       "first_detected_at": "2026-10-04T11:41:11.741671+00:00",
       "last_alert_at": "2026-10-04T11:41:11.741671+00:00",
       "change_pct": 7.39,
-      "engine_checked_at": "2026-12-08T01:52:42.705362+00:00",
+      "engine_checked_at": "2026-12-08T13:06:48.450930+00:00",
       "freshness": "FRESH",
       "official_publication_at": null,
-      "detection_lag_seconds": null
+      "detection_lag_seconds": null,
+      "retained_previous_official": true
     },
     {
       "currency": "IDR",
@@ -195,10 +202,11 @@
       "first_detected_at": "2026-10-26T00:15:36.945952+00:00",
       "last_alert_at": null,
       "change_pct": 2.99,
-      "engine_checked_at": "2026-12-08T01:52:42.705362+00:00",
+      "engine_checked_at": "2026-12-08T13:06:48.450930+00:00",
       "freshness": "DELAYED",
       "official_publication_at": null,
-      "detection_lag_seconds": null
+      "detection_lag_seconds": null,
+      "retained_previous_official": true
     },
     {
       "currency": "TRY",
@@ -217,10 +225,11 @@
       "first_detected_at": "2026-10-04T11:41:11.741671+00:00",
       "last_alert_at": "2026-10-04T11:41:11.741671+00:00",
       "change_pct": 40.16,
-      "engine_checked_at": "2026-12-08T01:52:42.705362+00:00",
+      "engine_checked_at": "2026-12-08T13:06:48.450930+00:00",
       "freshness": "FRESH",
       "official_publication_at": null,
-      "detection_lag_seconds": null
+      "detection_lag_seconds": null,
+      "retained_previous_official": true
     },
     {
       "currency": "CHF",
@@ -239,10 +248,11 @@
       "first_detected_at": "2026-10-04T11:41:11.741671+00:00",
       "last_alert_at": null,
       "change_pct": 1.46,
-      "engine_checked_at": "2026-12-08T01:52:42.705362+00:00",
+      "engine_checked_at": "2026-12-08T13:06:48.450930+00:00",
       "freshness": "FRESH",
       "official_publication_at": null,
-      "detection_lag_seconds": null
+      "detection_lag_seconds": null,
+      "retained_previous_official": true
     },
     {
       "currency": "PLN",
@@ -261,10 +271,11 @@
       "first_detected_at": "2026-10-04T11:41:11.741671+00:00",
       "last_alert_at": "2026-10-04T11:41:11.741671+00:00",
       "change_pct": 21.06,
-      "engine_checked_at": "2026-12-08T01:52:42.705362+00:00",
+      "engine_checked_at": "2026-12-08T13:06:48.450930+00:00",
       "freshness": "FRESH",
       "official_publication_at": null,
-      "detection_lag_seconds": null
+      "detection_lag_seconds": null,
+      "retained_previous_official": true
     },
     {
       "currency": "SEK",
@@ -283,10 +294,11 @@
       "first_detected_at": "2026-10-04T11:41:11.741671+00:00",
       "last_alert_at": "2026-10-04T11:41:11.741671+00:00",
       "change_pct": 6.15,
-      "engine_checked_at": "2026-12-08T01:52:42.705362+00:00",
+      "engine_checked_at": "2026-12-08T13:06:48.450930+00:00",
       "freshness": "FRESH",
       "official_publication_at": null,
-      "detection_lag_seconds": null
+      "detection_lag_seconds": null,
+      "retained_previous_official": true
     },
     {
       "currency": "NOK",
@@ -305,10 +317,11 @@
       "first_detected_at": "2026-10-04T11:41:11.741671+00:00",
       "last_alert_at": null,
       "change_pct": 2.96,
-      "engine_checked_at": "2026-12-08T01:52:42.705362+00:00",
+      "engine_checked_at": "2026-12-08T13:06:48.450930+00:00",
       "freshness": "FRESH",
       "official_publication_at": null,
-      "detection_lag_seconds": null
+      "detection_lag_seconds": null,
+      "retained_previous_official": true
     }
   ],
   "meta": {
