@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08T13:06:48.450930+00:00",
-  "engine_checked_at": "2026-12-08T13:06:48.450930+00:00",
+  "updated": "2026-12-09T00:05:27.660543+00:00",
+  "engine_checked_at": "2026-12-09T00:05:27.660543+00:00",
   "records": [
     {
       "currency": "USD",
@@ -14,12 +14,12 @@
       "primary_source": "BLS",
       "source_quality": "NATIONAL_OFFICIAL",
       "source_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/CES0500000003",
-      "source_checked_at": "2026-12-08T13:06:48.450930+00:00",
-      "observation_verified_at": "2026-12-08T13:06:48.450930+00:00",
+      "source_checked_at": "2026-12-09T00:05:27.660543+00:00",
+      "observation_verified_at": "2026-12-09T00:05:27.660543+00:00",
       "first_detected_at": "2026-12-04T18:59:00.691062+00:00",
       "last_alert_at": null,
       "change_pct": 0.21,
-      "engine_checked_at": "2026-12-08T13:06:48.450930+00:00",
+      "engine_checked_at": "2026-12-09T00:05:27.660543+00:00",
       "freshness": "FRESH",
       "official_publication_at": null,
       "detection_lag_seconds": null
@@ -36,16 +36,15 @@
       "primary_source": "ILOSTAT",
       "source_quality": "FALLBACK",
       "source_url": "https://rplumber.ilo.org/data/indicator/",
-      "source_checked_at": "2026-12-08T01:52:42.705362+00:00",
-      "observation_verified_at": "2026-12-08T01:52:42.705362+00:00",
+      "source_checked_at": "2026-12-09T00:05:27.660543+00:00",
+      "observation_verified_at": "2026-12-09T00:05:27.660543+00:00",
       "first_detected_at": "2026-10-04T11:41:11.741671+00:00",
       "last_alert_at": null,
       "change_pct": 3.96,
-      "engine_checked_at": "2026-12-08T13:06:48.450930+00:00",
+      "engine_checked_at": "2026-12-09T00:05:27.660543+00:00",
       "freshness": "FRESH",
       "official_publication_at": null,
-      "detection_lag_seconds": null,
-      "retained_previous_official": true
+      "detection_lag_seconds": null
     },
     {
       "currency": "INR",
@@ -59,16 +58,15 @@
       "primary_source": "ILOSTAT",
       "source_quality": "FALLBACK",
       "source_url": "https://rplumber.ilo.org/data/indicator/",
-      "source_checked_at": "2026-12-08T01:52:42.705362+00:00",
-      "observation_verified_at": "2026-12-08T01:52:42.705362+00:00",
+      "source_checked_at": "2026-12-09T00:05:27.660543+00:00",
+      "observation_verified_at": "2026-12-09T00:05:27.660543+00:00",
       "first_detected_at": "2026-10-04T11:41:11.741671+00:00",
       "last_alert_at": "2026-10-04T11:41:11.741671+00:00",
       "change_pct": 6.77,
-      "engine_checked_at": "2026-12-08T13:06:48.450930+00:00",
+      "engine_checked_at": "2026-12-09T00:05:27.660543+00:00",
       "freshness": "FRESH",
       "official_publication_at": null,
-      "detection_lag_seconds": null,
-      "retained_previous_official": true
+      "detection_lag_seconds": null
     },
     {
       "currency": "CAD",
@@ -82,16 +80,15 @@
       "primary_source": "ILOSTAT",
       "source_quality": "FALLBACK",
       "source_url": "https://rplumber.ilo.org/data/indicator/",
-      "source_checked_at": "2026-12-08T01:52:42.705362+00:00",
-      "observation_verified_at": "2026-12-08T01:52:42.705362+00:00",
+      "source_checked_at": "2026-12-09T00:05:27.660543+00:00",
+      "observation_verified_at": "2026-12-09T00:05:27.660543+00:00",
       "first_detected_at": "2026-10-04T11:41:11.741671+00:00",
       "last_alert_at": null,
       "change_pct": 3.06,
-      "engine_checked_at": "2026-12-08T13:06:48.450930+00:00",
+      "engine_checked_at": "2026-12-09T00:05:27.660543+00:00",
       "freshness": "FRESH",
       "official_publication_at": null,
-      "detection_lag_seconds": null,
-      "retained_previous_official": true
+      "detection_lag_seconds": null
     },
     {
       "currency": "BRL",
@@ -105,16 +102,15 @@
       "primary_source": "ILOSTAT",
       "source_quality": "FALLBACK",
       "source_url": "https://rplumber.ilo.org/data/indicator/",
-      "source_checked_at": "2026-12-08T01:52:42.705362+00:00",
-      "observation_verified_at": "2026-12-08T01:52:42.705362+00:00",
+      "source_checked_at": "2026-12-09T00:05:27.660543+00:00",
+      "observation_verified_at": "2026-12-09T00:05:27.660543+00:00",
       "first_detected_at": "2026-10-04T11:41:11.741671+00:00",
       "last_alert_at": "2026-10-04T11:41:11.741671+00:00",
       "change_pct": 7.55,
-      "engine_checked_at": "2026-12-08T13:06:48.450930+00:00",
+      "engine_checked_at": "2026-12-09T00:05:27.660543+00:00",
       "freshness": "FRESH",
       "official_publication_at": null,
-      "detection_lag_seconds": null,
-      "retained_previous_official": true
+      "detection_lag_seconds": null
     },
     {
       "currency": "RUB",
@@ -128,16 +124,15 @@
       "primary_source": "ILOSTAT",
       "source_quality": "FALLBACK",
       "source_url": "https://rplumber.ilo.org/data/indicator/",
-      "source_checked_at": "2026-12-08T01:52:42.705362+00:00",
-      "observation_verified_at": "2026-12-08T01:52:42.705362+00:00",
+      "source_checked_at": "2026-12-09T00:05:27.660543+00:00",
+      "observation_verified_at": "2026-12-09T00:05:27.660543+00:00",
       "first_detected_at": "2026-10-04T11:41:11.741671+00:00",
       "last_alert_at": "2026-10-04T11:41:11.741671+00:00",
       "change_pct": 59.77,
-      "engine_checked_at": "2026-12-08T13:06:48.450930+00:00",
+      "engine_checked_at": "2026-12-09T00:05:27.660543+00:00",
       "freshness": "STALE",
       "official_publication_at": null,
-      "detection_lag_seconds": null,
-      "retained_previous_official": true
+      "detection_lag_seconds": null
     },
     {
       "currency": "AUD",
@@ -151,16 +146,15 @@
       "primary_source": "ILOSTAT",
       "source_quality": "FALLBACK",
       "source_url": "https://rplumber.ilo.org/data/indicator/",
-      "source_checked_at": "2026-12-08T01:52:42.705362+00:00",
-      "observation_verified_at": "2026-12-08T01:52:42.705362+00:00",
+      "source_checked_at": "2026-12-09T00:05:27.660543+00:00",
+      "observation_verified_at": "2026-12-09T00:05:27.660543+00:00",
       "first_detected_at": "2026-10-04T11:41:11.741671+00:00",
       "last_alert_at": null,
       "change_pct": 4.9,
-      "engine_checked_at": "2026-12-08T13:06:48.450930+00:00",
+      "engine_checked_at": "2026-12-09T00:05:27.660543+00:00",
       "freshness": "STALE",
       "official_publication_at": null,
-      "detection_lag_seconds": null,
-      "retained_previous_official": true
+      "detection_lag_seconds": null
     },
     {
       "currency": "MXN",
@@ -174,16 +168,15 @@
       "primary_source": "ILOSTAT",
       "source_quality": "FALLBACK",
       "source_url": "https://rplumber.ilo.org/data/indicator/",
-      "source_checked_at": "2026-12-08T01:52:42.705362+00:00",
-      "observation_verified_at": "2026-12-08T01:52:42.705362+00:00",
+      "source_checked_at": "2026-12-09T00:05:27.660543+00:00",
+      "observation_verified_at": "2026-12-09T00:05:27.660543+00:00",
       "first_detected_at": "2026-10-04T11:41:11.741671+00:00",
       "last_alert_at": "2026-10-04T11:41:11.741671+00:00",
       "change_pct": 7.39,
-      "engine_checked_at": "2026-12-08T13:06:48.450930+00:00",
+      "engine_checked_at": "2026-12-09T00:05:27.660543+00:00",
       "freshness": "FRESH",
       "official_publication_at": null,
-      "detection_lag_seconds": null,
-      "retained_previous_official": true
+      "detection_lag_seconds": null
     },
     {
       "currency": "IDR",
@@ -197,16 +190,15 @@
       "primary_source": "ILOSTAT",
       "source_quality": "FALLBACK",
       "source_url": "https://rplumber.ilo.org/data/indicator/",
-      "source_checked_at": "2026-12-08T01:52:42.705362+00:00",
-      "observation_verified_at": "2026-12-08T01:52:42.705362+00:00",
+      "source_checked_at": "2026-12-09T00:05:27.660543+00:00",
+      "observation_verified_at": "2026-12-09T00:05:27.660543+00:00",
       "first_detected_at": "2026-10-26T00:15:36.945952+00:00",
       "last_alert_at": null,
       "change_pct": 2.99,
-      "engine_checked_at": "2026-12-08T13:06:48.450930+00:00",
+      "engine_checked_at": "2026-12-09T00:05:27.660543+00:00",
       "freshness": "DELAYED",
       "official_publication_at": null,
-      "detection_lag_seconds": null,
-      "retained_previous_official": true
+      "detection_lag_seconds": null
     },
     {
       "currency": "TRY",
@@ -220,16 +212,15 @@
       "primary_source": "ILOSTAT",
       "source_quality": "FALLBACK",
       "source_url": "https://rplumber.ilo.org/data/indicator/",
-      "source_checked_at": "2026-12-08T01:52:42.705362+00:00",
-      "observation_verified_at": "2026-12-08T01:52:42.705362+00:00",
+      "source_checked_at": "2026-12-09T00:05:27.660543+00:00",
+      "observation_verified_at": "2026-12-09T00:05:27.660543+00:00",
       "first_detected_at": "2026-10-04T11:41:11.741671+00:00",
       "last_alert_at": "2026-10-04T11:41:11.741671+00:00",
       "change_pct": 40.16,
-      "engine_checked_at": "2026-12-08T13:06:48.450930+00:00",
+      "engine_checked_at": "2026-12-09T00:05:27.660543+00:00",
       "freshness": "FRESH",
       "official_publication_at": null,
-      "detection_lag_seconds": null,
-      "retained_previous_official": true
+      "detection_lag_seconds": null
     },
     {
       "currency": "CHF",
@@ -243,16 +234,15 @@
       "primary_source": "ILOSTAT",
       "source_quality": "FALLBACK",
       "source_url": "https://rplumber.ilo.org/data/indicator/",
-      "source_checked_at": "2026-12-08T01:52:42.705362+00:00",
-      "observation_verified_at": "2026-12-08T01:52:42.705362+00:00",
+      "source_checked_at": "2026-12-09T00:05:27.660543+00:00",
+      "observation_verified_at": "2026-12-09T00:05:27.660543+00:00",
       "first_detected_at": "2026-10-04T11:41:11.741671+00:00",
       "last_alert_at": null,
       "change_pct": 1.46,
-      "engine_checked_at": "2026-12-08T13:06:48.450930+00:00",
+      "engine_checked_at": "2026-12-09T00:05:27.660543+00:00",
       "freshness": "FRESH",
       "official_publication_at": null,
-      "detection_lag_seconds": null,
-      "retained_previous_official": true
+      "detection_lag_seconds": null
     },
     {
       "currency": "PLN",
@@ -266,16 +256,15 @@
       "primary_source": "ILOSTAT",
       "source_quality": "FALLBACK",
       "source_url": "https://rplumber.ilo.org/data/indicator/",
-      "source_checked_at": "2026-12-08T01:52:42.705362+00:00",
-      "observation_verified_at": "2026-12-08T01:52:42.705362+00:00",
+      "source_checked_at": "2026-12-09T00:05:27.660543+00:00",
+      "observation_verified_at": "2026-12-09T00:05:27.660543+00:00",
       "first_detected_at": "2026-10-04T11:41:11.741671+00:00",
       "last_alert_at": "2026-10-04T11:41:11.741671+00:00",
       "change_pct": 21.06,
-      "engine_checked_at": "2026-12-08T13:06:48.450930+00:00",
+      "engine_checked_at": "2026-12-09T00:05:27.660543+00:00",
       "freshness": "FRESH",
       "official_publication_at": null,
-      "detection_lag_seconds": null,
-      "retained_previous_official": true
+      "detection_lag_seconds": null
     },
     {
       "currency": "SEK",
@@ -289,16 +278,15 @@
       "primary_source": "ILOSTAT",
       "source_quality": "FALLBACK",
       "source_url": "https://rplumber.ilo.org/data/indicator/",
-      "source_checked_at": "2026-12-08T01:52:42.705362+00:00",
-      "observation_verified_at": "2026-12-08T01:52:42.705362+00:00",
+      "source_checked_at": "2026-12-09T00:05:27.660543+00:00",
+      "observation_verified_at": "2026-12-09T00:05:27.660543+00:00",
       "first_detected_at": "2026-10-04T11:41:11.741671+00:00",
       "last_alert_at": "2026-10-04T11:41:11.741671+00:00",
       "change_pct": 6.15,
-      "engine_checked_at": "2026-12-08T13:06:48.450930+00:00",
+      "engine_checked_at": "2026-12-09T00:05:27.660543+00:00",
       "freshness": "FRESH",
       "official_publication_at": null,
-      "detection_lag_seconds": null,
-      "retained_previous_official": true
+      "detection_lag_seconds": null
     },
     {
       "currency": "NOK",
@@ -312,16 +300,15 @@
       "primary_source": "ILOSTAT",
       "source_quality": "FALLBACK",
       "source_url": "https://rplumber.ilo.org/data/indicator/",
-      "source_checked_at": "2026-12-08T01:52:42.705362+00:00",
-      "observation_verified_at": "2026-12-08T01:52:42.705362+00:00",
+      "source_checked_at": "2026-12-09T00:05:27.660543+00:00",
+      "observation_verified_at": "2026-12-09T00:05:27.660543+00:00",
       "first_detected_at": "2026-10-04T11:41:11.741671+00:00",
       "last_alert_at": null,
       "change_pct": 2.96,
-      "engine_checked_at": "2026-12-08T13:06:48.450930+00:00",
+      "engine_checked_at": "2026-12-09T00:05:27.660543+00:00",
       "freshness": "FRESH",
       "official_publication_at": null,
-      "detection_lag_seconds": null,
-      "retained_previous_official": true
+      "detection_lag_seconds": null
     }
   ],
   "meta": {
