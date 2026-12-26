@@ -1,36 +1,36 @@
 {
-  "checked_at": "2026-12-26T18:00:16.975918+00:00",
+  "checked_at": "2026-12-26T21:42:14.386378+00:00",
   "engine": "GSWL Data Engine V4.2",
   "sources": {
     "BLS_US": {
       "ok": true,
       "mode": "ACTIVE_FEED",
-      "checked_at": "2026-12-26T18:00:16.975918+00:00",
+      "checked_at": "2026-12-26T21:42:14.386378+00:00",
       "series_id": "CES0500000003",
       "latest_period": "2026-11"
     },
     "ILOSTAT_MONTHLY": {
       "ok": false,
       "mode": "ACTIVE_FALLBACK",
-      "checked_at": "2026-12-26T18:00:16.975918+00:00",
+      "checked_at": "2026-12-26T21:42:14.386378+00:00",
       "error": "HTTP Error 400: Bad Request"
     },
     "ILOSTAT_QUARTERLY": {
       "ok": false,
       "mode": "ACTIVE_FALLBACK",
-      "checked_at": "2026-12-26T18:00:16.975918+00:00",
+      "checked_at": "2026-12-26T21:42:14.386378+00:00",
       "error": "HTTP Error 400: Bad Request"
     },
     "ILOSTAT_ANNUAL": {
       "ok": true,
       "mode": "ACTIVE_FALLBACK",
-      "checked_at": "2026-12-26T18:00:16.975918+00:00",
+      "checked_at": "2026-12-26T21:42:14.386378+00:00",
       "last_modified": null
     },
     "EUROSTAT": {
       "ok": true,
       "mode": "MONITOR",
-      "checked_at": "2026-12-26T18:00:16.975918+00:00",
+      "checked_at": "2026-12-26T21:42:14.386378+00:00",
       "bytes": 153495,
       "last_modified": null,
       "url": "https://ec.europa.eu/eurostat/api/dissemination/catalogue/rss/en/statistics-update.rss"
@@ -38,7 +38,7 @@
     "OECD": {
       "ok": true,
       "mode": "MONITOR",
-      "checked_at": "2026-12-26T18:00:16.975918+00:00",
+      "checked_at": "2026-12-26T21:42:14.386378+00:00",
       "bytes": 142314,
       "last_modified": "2022-12-02",
       "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SAE,DSD_EARNINGS@AV_AN_WAGE,1.0/all?startPeriod=2024&dimensionAtObservation=AllDimensions"
@@ -46,7 +46,7 @@
     "ONS_UK": {
       "ok": true,
       "mode": "MONITOR",
-      "checked_at": "2026-12-26T18:00:16.975918+00:00",
+      "checked_at": "2026-12-26T21:42:14.386378+00:00",
       "bytes": 1590,
       "last_modified": null,
       "url": "https://api.beta.ons.gov.uk/v1/datasets?limit=1"
@@ -54,21 +54,21 @@
     "STATCAN_CA": {
       "ok": false,
       "mode": "MONITOR",
-      "checked_at": "2026-12-26T18:00:16.975918+00:00",
+      "checked_at": "2026-12-26T21:42:14.386378+00:00",
       "error": "HTTP Error 403: Forbidden",
       "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410022201"
     },
     "ABS_AU": {
       "ok": false,
       "mode": "MONITOR",
-      "checked_at": "2026-12-26T18:00:16.975918+00:00",
+      "checked_at": "2026-12-26T21:42:14.386378+00:00",
       "error": "HTTP Error 503: Service Temporarily Unavailable",
       "url": "https://www.abs.gov.au/statistics/labour/earnings-and-working-conditions/average-weekly-earnings-australia/latest-release"
     },
     "ESTAT_JP": {
       "ok": true,
       "mode": "MONITOR",
-      "checked_at": "2026-12-26T18:00:16.975918+00:00",
+      "checked_at": "2026-12-26T21:42:14.386378+00:00",
       "bytes": 199104,
       "last_modified": null,
       "url": "https://www.e-stat.go.jp/en/stat-search/database"
@@ -76,7 +76,7 @@
     "KOSIS_KR": {
       "ok": true,
       "mode": "MONITOR",
-      "checked_at": "2026-12-26T18:00:16.975918+00:00",
+      "checked_at": "2026-12-26T21:42:14.386378+00:00",
       "bytes": 51320,
       "last_modified": null,
       "url": "https://kosis.kr/eng/"
@@ -84,23 +84,23 @@
     "INEGI_MX": {
       "ok": true,
       "mode": "MONITOR",
-      "checked_at": "2026-12-26T18:00:16.975918+00:00",
+      "checked_at": "2026-12-26T21:42:14.386378+00:00",
       "bytes": 154963,
-      "last_modified": "Mon, 21 Dec 2026 16:57:11 GMT",
+      "last_modified": "Mon, 21 Dec 2026 16:57:54 GMT",
       "url": "https://www.inegi.org.mx/"
     },
     "GASTAT_SA": {
       "ok": true,
       "mode": "MONITOR",
-      "checked_at": "2026-12-26T18:00:16.975918+00:00",
-      "bytes": 244,
+      "checked_at": "2026-12-26T21:42:14.386378+00:00",
+      "bytes": 259553,
       "last_modified": null,
       "url": "https://www.stats.gov.sa/en"
     },
     "FSO_CH": {
       "ok": true,
       "mode": "MONITOR",
-      "checked_at": "2026-12-26T18:00:16.975918+00:00",
+      "checked_at": "2026-12-26T21:42:14.386378+00:00",
       "bytes": 79001,
       "last_modified": null,
       "url": "https://www.bfs.admin.ch/bfs/en/home/statistics/work-income/wages-income-employment-labour-costs.html"
@@ -108,15 +108,15 @@
     "STATISTICS_PL": {
       "ok": true,
       "mode": "MONITOR",
-      "checked_at": "2026-12-26T18:00:16.975918+00:00",
+      "checked_at": "2026-12-26T21:42:14.386378+00:00",
       "bytes": 76788,
-      "last_modified": "Sat, 26 Dec 2026 18:00:31 GMT",
+      "last_modified": "Sat, 26 Dec 2026 21:42:33 GMT",
       "url": "https://stat.gov.pl/en/"
     },
     "SSB_NO": {
       "ok": true,
       "mode": "MONITOR",
-      "checked_at": "2026-12-26T18:00:16.975918+00:00",
+      "checked_at": "2026-12-26T21:42:14.386378+00:00",
       "bytes": 177411,
       "last_modified": null,
       "url": "https://www.ssb.no/en/arbeid-og-lonn/lonn-og-arbeidskraftkostnader"
@@ -124,7 +124,7 @@
     "NBS_CN": {
       "ok": true,
       "mode": "MONITOR",
-      "checked_at": "2026-12-26T18:00:16.975918+00:00",
+      "checked_at": "2026-12-26T21:42:14.386378+00:00",
       "bytes": 25268,
       "last_modified": null,
       "url": "https://www.stats.gov.cn/english/"
@@ -132,7 +132,7 @@
     "MOSPI_IN": {
       "ok": true,
       "mode": "MONITOR",
-      "checked_at": "2026-12-26T18:00:16.975918+00:00",
+      "checked_at": "2026-12-26T21:42:14.386378+00:00",
       "bytes": 3326,
       "last_modified": null,
       "url": "https://www.mospi.gov.in/"
